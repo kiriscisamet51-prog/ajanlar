@@ -1,3 +1,3 @@
-# AJANLAR
+# Sanal Ofisim
 
-AJANLAR uygulamasının güncelleme dosyaları. Uygulama yeni sürümü buradan kendisi alır.
+Sanal Ofisim uygulamasının güncelleme dosyaları. Uygulama yeni sürümü buradan kendisi alır.
